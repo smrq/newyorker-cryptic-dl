@@ -1,0 +1,14 @@
+{
+  "name": "newyorker-cryptic-dl",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js --fetch --parse",
+    "fetch": "node index.js --fetch",
+    "parse": "node index.js --parse"
+  },
+  "author": "Greg Smith <smrq@smrq.net>",
+  "license": "MIT",
+  "description": "Downloader for cryptic crosswords from the New Yorker"
+}
